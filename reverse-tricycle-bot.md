@@ -70,6 +70,8 @@ obniz Boardに、モーターやLED等を接続。
 
 ### Node-RED 使用ノード
 
+下記ノードを使用可能にした後、フローファイル([flows.json](https://github.com/kolinz/ctechbot-project/blob/main/node-red/flows.json))をNode-REDにインポートしてください。
+
 | ノード名 | 区分 | パッケージ名|　ライセンス |
 | :----- |  :----- | :----- | :----- |
 | http in | 標準 | node-red | Apache-2.0 |
@@ -79,5 +81,7 @@ obniz Boardに、モーターやLED等を接続。
 | button | 追加パッケージ | node-red-dashboard | Apache-2.0 |
 | iframe | 追加パッケージ | node-red-node-ui-iframe | Apache-2.0 |
 
-# 作り方
+インポート後、templateノードをダブルクリックし、0000-0000となっているobniz IDをお使いのobniz BoardのIDに変更します。また、obniz-functionノードをダブルクリックし、こちらもobniz IDを書き換えます。
+
+# 本体の作り方
 ctechbot-projectの[サポートサイト](https://mydocument.atlassian.net/wiki/spaces/CTECHBOT/pages/1701347329)をご覧ください。
