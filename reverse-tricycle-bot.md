@@ -2,6 +2,8 @@
 ## 概要
 前輪の２輪で前進や後退、左回転、右回転、停止の制御を行うロボットです。後輪はボールキャスターを使用しています。スマートフォン等のWebブラウザで、インターネットを使い、IBM Cloudなどで動くNode-REDを介して、マイコンボードのobniz Boardを用いてロボットを制御します。また、LEDの点灯を制御することもできます。
 
+This robot car uses two front wheels to control forward and backward movement, left rotation, right rotation, and stop. The rear wheels use ball casters. The robot is controlled using a web browser such as a smart phone, using the Internet, via Node-RED running on IBM Cloud, etc.
+
 ![ctechbot-tricycle-image](https://user-images.githubusercontent.com/16685896/183144062-0c4641f0-18a6-4682-a239-4e2fb057ef14.png)
 
 ### システム構成
