@@ -1,6 +1,6 @@
-# Reverse Tricycle (二輪駆動三輪ラジコン)
+# Reverse Tricycle (二輪駆動三輪ラジコン) with Node-RED
 ## 概要
-前輪の２輪で前進や後退、左回転、右回転、停止の制御を行うロボットです。後輪はボールキャスターを使用しています。スマートフォン等のWebブラウザで、インターネットを使い、Node-REDを介して、マイコンボードのobniz Boardを用いてロボットを制御します。また、LEDの点灯を制御することもできます。
+前輪の２輪で前進や後退、左回転、右回転、停止の制御を行うロボットです。後輪はボールキャスターを使用しています。スマートフォン等のWebブラウザで、インターネットを使い、IBM Cloudなどで動くNode-REDを介して、マイコンボードのobniz Boardを用いてロボットを制御します。また、LEDの点灯を制御することもできます。
 
 ![ctechbot-tricycle-image](https://user-images.githubusercontent.com/16685896/183144062-0c4641f0-18a6-4682-a239-4e2fb057ef14.png)
 
