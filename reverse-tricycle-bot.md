@@ -8,7 +8,7 @@ This robot car uses two front wheels to control forward and backward movement, l
 
 ### システム構成
 * ビジュアルプログラミングツールのNode-RED環境が必要です。ここでは「[IBM Cloud Code Engine](https://www.ibm.com/jp-ja/products/code-engine)」を使用しています。
-  * Node-RED環境は、WatsonなどのAIサービスや天気予報サービスなどを使用しない場合は、「IBM Cloud Code Engine」の代わりに「[Github Codespaces](https://github.co.jp/features/codespaces)」や「[PaizaCloud](https://paiza.cloud/ja/)」を使用することも可能です。
+  * Node-RED環境は、WatsonなどのAIサービスや天気予報サービスなどを使用しない場合は、「IBM Cloud Code Engine」の代わりに「[Github Codespaces](https://github.co.jp/features/codespaces)」や「[PaizaCloud](https://paiza.cloud/ja/)」を使用することも可能です。「Github Codespaces」におけるNode-RED環境の構築手順は、「[Github Codespaces を用いた開発環境および検証環境構築（Node-REDを例に）](https://mydocument.atlassian.net/wiki/spaces/support4textbook/pages/1754660913/Github+Codespaces+Node-RED)」をご覧ください。
 
 ![system-image01](https://user-images.githubusercontent.com/16685896/183301554-e38828aa-eb47-4d3c-a826-ef5b56fda941.png)
 
